@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>getfishy.lol</title><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{background:#070a10;color:#f5f7fc;font:17px/1.5 -apple-system,system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0}a{color:inherit}</style></head>
+<body><a href="./">getfishy.lol</a>
+<script>/* /NAME opens that page. On name.github.io/folder/NAME the folder is kept. */
+var p=location.pathname.split('/').filter(Boolean),b=/\.github\.io$/.test(location.hostname)&&p.length>1?'/'+p.shift()+'/':'/',n=p[0]||'';
+document.querySelector('a').href=b;location.replace(b+(/^[A-Za-z0-9_]{3,20}$/.test(n)?'#'+n:''));</script></body></html>

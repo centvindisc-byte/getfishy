@@ -1,1 +1,11 @@
 # getfishy
+
+A profile page for Roblox players: your avatar, stats, links and song behind one link.
+
+Open it: https://centvindisc-byte.github.io/getfishy/
+
+- Pages people make are kept in their own browser and travel inside the link they share. Nothing is sent to a server.
+- Premium is a demo. Nothing is charged.
+- The Discord, TikTok and YouTube links on the fishylvl page are samples.
+
+Not affiliated with Roblox. Icons: Phosphor (MIT) and Font Awesome brand icons (CC BY 4.0). Typeface: Inter (SIL OFL 1.1).
